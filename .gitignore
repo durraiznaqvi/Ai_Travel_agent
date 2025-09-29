@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Other OS/editor junk
+.DS_Store
+*.log
+# Python
+venv/
+__pycache__/
+
+# Secrets
+.env
+
+# Local memory store
+memory_store/
+.env
+venv/
+__pycache__/
+memory_store/
